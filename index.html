@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio of Dagmawit Abate, Frontend Developer.">
+    <title>Dagmawit Abate | Frontend Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar" aria-label="Main navigation">
+            <a href="#home" class="logo"><span>DAGMAWIT.</span></a>
+            <button class="menu-btn" id="menu-btn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="home" id="home">
+            <div class="home-content">
+                <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+                <h1>Hello, I'm <span>Dagmawit Abate</span></h1>
+                <h2>Third year computer science student</h2>
+                <p class="intro">I am passionate about technology, programming and creating beautiful, responsive websites. I enjoy learning new skills and turning ideas into digital experiences.</p>
+                <div class="home-buttons">
+                    <a href="#projects" class="btn">View My Work</a>
+                    <a href="#contact" class="btn outline">Contact Me</a>
+                </div>
+            </div>
+            <div class="home-image">
+                <div class="profile-circle">
+                    <img src="images/profile.jpg" alt="Portrait of Dagmawit Abate">
+                </div>
+                <div class="profile-text">Creative mind. Growing developer.</div>
+            </div>
+        </section>
+
+        <section class="section" id="about">
+            <h2 class="section-title">About <span>Me</span></h2>
+            <div class="about-content">
+                <div class="about-card">
+                    <h3>Who Am I?</h3>
+                    <p>My name is Dagmawit Abate. I am an aspiring Frontend Developer with an interest in web development and software programming.</p>
+                    <p>I enjoy creating websites using HTML, CSS and JavaScript. I am continuously improving my programming knowledge and developing my technical skills.</p>
+                    <p>My goal is to become a skilled developer who creates useful, creative and user-friendly applications.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section skills-section" id="skills">
+            <h2 class="section-title">My <span>Skills</span></h2>
+            <p class="section-description">Technologies and programming languages I am learning.</p>
+          
+            <div class="skill-logos">
+                <span class="skill-logo" id="logo-html" title="HTML"><img src="images/logo-html.png" alt="HTML"></span>
+                <span class="skill-logo" id="logo-css" title="CSS"><img src="images/logo-css.png" alt="CSS"></span>
+                <span class="skill-logo" id="logo-js" title="JavaScript"><img src="images/logo-js.png" alt="JavaScript"></span>
+                <span class="skill-logo" id="logo-java" title="Java"><img src="images/logo-java.png" alt="Java"></span>
+                <span class="skill-logo" id="logo-cpp" title="C++"><img src="images/logo-cpp.png" alt="C++"></span>
+                <span class="skill-logo" id="logo-sql" title="SQL"><img src="images/logo-sql.png" alt="SQL"></span>
+            </div>
+        </section>
+
+        <section class="section" id="services">
+            <h2 class="section-title">My <span>Services</span></h2>
+            <div class="services-container">
+                <article class="service-card"><div class="service-icon">⌘</div><h3>Frontend Development</h3><p>Creating responsive and attractive websites using HTML, CSS and JavaScript.</p></article>
+                <article class="service-card"><div class="service-icon">✦</div><h3>Website Design</h3><p>Designing clean, modern and user-friendly website interfaces.</p></article>
+                <article class="service-card"><div class="service-icon">{ }</div><h3>Programming</h3><p>Developing programming solutions using Java and C++.</p></article>
+            </div>
+        </section>
+
+        <section class="section projects-section" id="projects">
+            <h2 class="section-title">My <span>Projects</span></h2>
+            <p class="section-description">A selection of database and programming projects I have worked on.</p>
+            <div class="projects-container">
+                <article class="project-card">
+                    <img src="images/tona-preview.png" alt="Recreated preview of Tona Laundry Management System">
+                    <div class="project-info">
+                        <p class="project-type">DATABASE PROJECT</p>
+                        <h3>Tona Laundry Management System</h3>
+                        <p>A database system concept for managing customers, laundry orders, employees, inventory and payments. The project also considers transactions, security, concurrency and backup recovery.</p>
+                        <span>Database | SQL concepts | Transactions</span>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <img src="images/electronics-preview.png" alt="Recreated console preview of Electronics Shop Management System">
+                    <div class="project-info">
+                        <p class="project-type">JAVA APPLICATION</p>
+                        <h3>Electronics Shop Management System</h3>
+                        <p>A Java console application for admin login, viewing and searching products, checking stock, adding and updating items, processing purchases and viewing purchase history.</p>
+                        <span>Java | OOP | ArrayList</span>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <img src="images/cooperative-preview.png" alt="Recreated database diagram preview of Cooperative Fund Management System">
+                    <div class="project-info">
+                        <p class="project-type">DATABASE DESIGN</p>
+                        <h3>Cooperative Fund Management System</h3>
+                        <p>A database design covering members, contributions, cooperative funds, transaction records, profit distribution and financial reports, with relationships between the main entities.</p>
+                        <span>ER Diagram | Database | Draw.io</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section education-section" id="education">
+            <h2 class="section-title">My <span>Education</span></h2>
+            <div class="education-card">
+                <div class="education-mark">🎓</div>
+                <div>
+                    <h3>Academic Background</h3>
+                    <p>I am developing my knowledge in programming, computer science and web technologies.</p>
+                    <p><strong>Institution:</strong> Wolaita Sodo University</p>
+                    <p><strong>Department:</strong> Computer Science</p>
+                    <h3 class="goal-heading">Career Goal</h3>
+                    <p>My goal is to become a skilled developer and create useful, creative and user-friendly digital experiences.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section contact-section" id="contact">
+            <h2 class="section-title">Contact <span>Me</span></h2>
+            <p class="section-description">Have a project or opportunity? Message me on any of these.</p>
+
+          
+            <div class="contact-grid">
+                <a class="contact-card" href="mailto:adagmawit18@gmail.com">
+                    <span class="contact-logo"><img src="images/email.png" alt="Email"></span>
+                    <span><strong>Email</strong><em>adagmawit18@gmail.com</em></span>
+                </a>
+                <a class="contact-card" href="https://github.com/adagmawit18-collab" target="_blank" rel="noopener noreferrer">
+                    <span class="contact-logo"><img src="images/github.png" alt="GitHub"></span>
+                    <span><strong>GitHub</strong><em>github.com</em></span>
+                </a>
+                <a class="contact-card" href="https://www.linkedin.com/in/dagmawit-abate-0281ba331" target="_blank" rel="noopener noreferrer">
+                    <span class="contact-logo"><img src="images/linkedin.png" alt="LinkedIn"></span>
+                    <span><strong>LinkedIn</strong><em>Dagmawit Abate</em></span>
+                </a>
+                <a class="contact-card" href="https://t.me/Dianathatcher" target="_blank" rel="noopener noreferrer">
+                    <span class="contact-logo"><img src="images/telegram.png" alt="Telegram"></span>
+                    <span><strong>Telegram</strong><em>@Dianathatcher</em></span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© <span id="year"></span> Dagmawit Abate. Designed with passion and creativity.</p>
+        <a href="#home">Back to Top ↑</a>
+    </footer>
+</body>
+</html>
